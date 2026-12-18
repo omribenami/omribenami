@@ -40,7 +40,7 @@ omri@arch:~$ whoami --verbose
 <a href="https://myapiai.com"><img src="assets/card-myapi.svg" width="49%" alt="MyApi"/></a>
 <a href="https://github.com/omribenami/omarchy-ai-plugin"><img src="assets/card-omarchy-plugin.svg" width="49%" alt="omarchy-ai-plugin"/></a>
 <a href="https://github.com/omribenami/OpenWakeWord-HEB"><img src="assets/card-wakeword.svg" width="49%" alt="OpenWakeWord-HEB"/></a>
-<a href="https://github.com/omribenami/ha-amazon-order-status"><img src="assets/card-homeassistant.svg" width="49%" alt="Home Assistant lab"/></a>
+<a href="https://github.com/omribenami/forge"><img src="assets/card-forge.svg" width="49%" alt="Forge"/></a>
 </p>
 
 <details>
